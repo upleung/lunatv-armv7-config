@@ -2,7 +2,7 @@ name: JSON Build, API Check & Encoding
 
 on:
   schedule:
-    - cron: "0 17 * * *"  # 每天北京时间凌晨1点运行 (UTC 17点)
+    - cron: "28 22 * * *"  # 每天北京时间早晨6点运行 (UTC 22点)
   push:
     paths:
       - 'LunaTV-config.json'
